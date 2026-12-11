@@ -1,0 +1,20 @@
+{
+  "name": "drkv_ec2_utils_v2",
+  "package": "drkv_ec2_utils_v2",
+  "version": "1.0.0",
+  "title": "مكتبة drkv_ec2_utils_v2 للغة APL",
+  "description": "مكتبة drkv_ec2_utils_v2 للغة APL. كلمات عربية للغة APL تلف حزمة drkv_ec2_utils_v2.",
+  "entry": "drkv_ec2_utils_v2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "drkv_ec2_utils_v2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drkv_ec2_utils_v2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drkv_ec2_utils_v2"
+}
